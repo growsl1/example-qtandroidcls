@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>resource/icon/growsl-icon.png</file>
+        <file>resource/icon/growsl-icon.ico</file>
+    </qresource>
+</RCC>
